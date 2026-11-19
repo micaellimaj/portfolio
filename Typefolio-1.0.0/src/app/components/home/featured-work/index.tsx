@@ -8,6 +8,37 @@ const FeaturedWork = () => {
 
     const featureWork = [
         {
+            title: "Radar de Expansão AI",
+            date: "Novembro de 2026 - Em andamento",
+            category: "Challenge",
+            description: "Construção de uma arquitetura Lakehouse ponta a ponta (Bronze, Silver e Gold) desenvolvida com Spec-Driven Development e IA como parceira de código. O pipeline ingere e cruza dados públicos das APIs do IBGE e do Banco Central (BCB) via Python com persistência no Supabase, estrutura modelagem Star Schema, calcula scores de atratividade municipal e automatiza a atualização incremental via n8n, entregando um ranking executivo em Streamlit.",
+            image: "/images/feature-work/RadarExpansao.jpeg",
+            imagePosition: "object-left",
+            roles: ["Python", "Pandas", "PostgreSQL", "Supabase", "n8n", "Streamlit", "Engenharia de Dados", "Spec-Driven AI"],
+            collaborators: [
+                {
+                    name: "Micael Lima",
+                    github_url: "https://github.com/micaellimaj",
+                    avatar_url: "https://avatars.githubusercontent.com/u/131397330?v=4"
+                },
+                {
+                    name: "Heitor Graciani",
+                    github_url: "https://github.com/heitorgraciani",
+                    avatar_url: "https://avatars.githubusercontent.com/u/50665744?v=4"
+                },
+                {
+                    name: "Marlon Vargas",
+                    github_url: "https://github.com/Mssvargas",
+                    avatar_url: "https://avatars.githubusercontent.com/u/168152902?v=4"
+                },
+                {
+                    name: "Guilherme Sobral",
+                    github_url: "https://github.com/Sobral-git",
+                    avatar_url: "https://avatars.githubusercontent.com/u/285694882?v=4"
+                }
+            ]
+        },
+        {
             title: "Inteligência Legislativa com IA",
             date: "Junho de 2026",
             category: "Challenge",
@@ -19,6 +50,11 @@ const FeaturedWork = () => {
             slides_url: "https://gamma.app/docs/SQUAD-LegoDados-s83lzb6w7v4a9kh",
             slides_url2: "https://canva.link/asl0640ohoj05h6",
             collaborators: [
+                {
+                    name: "Micael Lima",
+                    github_url: "https://github.com/micaellimaj",
+                    avatar_url: "https://avatars.githubusercontent.com/u/131397330?v=4"
+                },
                 {
                     name: "Heitor Graciani",
                     github_url: "https://github.com/heitorgraciani",
@@ -99,33 +135,15 @@ const FeaturedWork = () => {
             doc_url: "https://docs.google.com/document/d/1pEw4LYnfh1pbuMeG3k8QeFtqCxvXlz2MEeL4Mtqfztk/edit?tab=t.0",
             deploy_url: "https://www.canva.com/design/DAGggzegzE4/Jk8OixOBUiCpbn08yUgKbw/view?utm_content=DAGggzegzE4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb22456d414",
             collaborators: [
+                 {
+                    name: "Micael Lima",
+                    github_url: "https://github.com/micaellimaj",
+                    avatar_url: "https://avatars.githubusercontent.com/u/131397330?v=4"
+                },
                 {
                     name: "Lucas Vinicios",
                     github_url: "https://github.com/Lucas-pypy",
                     avatar_url: "https://avatars.githubusercontent.com/u/179267458?v=4"
-                }
-            ]
-        },
-        {
-            title: "Painel Interativo de Perfil de Compra de Clientes",
-            date: "Julho de 2024",
-            category: "Analytics",
-            description: "O projeto consiste em uma plataforma de Business Intelligence desenvolvida com Python para otimizar a tomada de decisão estratégica. Utilizando uma base de 3.900 clientes, o sistema transforma dados brutos em insights acionáveis através de uma interface web dinâmica.",
-            image: "/images/feature-work/clotingstore.jpg",
-            roles: ["Python", "streamlit", "Plotly", "Pandas", "Seaborn", "Dashboard", "Analytics"],
-            github_url: "https://github.com/micaellimaj/Projeto_Dev_Python",
-            doc_url: "https://docs.google.com/document/d/1K526rEqNuQDH4YWakC3uHZka4V30h2eSE8JZXEfyVB8/edit?usp=sharing",
-            deploy_url: "https://clothingstore.streamlit.app/",
-            collaborators: [
-                {
-                    name: "Fernando Torres",
-                    github_url: "https://github.com/Fernalss",
-                    avatar_url: "https://avatars.githubusercontent.com/u/142063734?v=4"
-                },
-                {
-                    name: "Enrico Cassimiro",
-                    github_url: "https://github.com/EnricoCassimiro",
-                    avatar_url: "https://avatars.githubusercontent.com/u/155919496?v=4"
                 }
             ]
         },
@@ -204,7 +222,7 @@ const FeaturedWork = () => {
                                             src={value.image}
                                             alt={value.title}
                                             fill
-                                            className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500 ease-in-out"
+                                            className={`w-full h-full object-cover ${value.imagePosition || "object-center"} group-hover:scale-105 transition-all duration-500 ease-in-out`}
                                         />
                                         
                                         <div className="absolute top-3 right-3 p-[1px] rounded transition-all duration-300 hover:bg-[linear-gradient(96.09deg,_#9282F8_12.17%,_#F3CA4D_90.71%)] hover:scale-105 shadow-md">
