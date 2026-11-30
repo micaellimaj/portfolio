@@ -15,6 +15,7 @@ const FeaturedWork = () => {
             image: "/images/feature-work/RadarExpansao.jpeg",
             imagePosition: "object-left",
             roles: ["Python", "Pandas", "PostgreSQL", "Supabase", "n8n", "Streamlit", "Engenharia de Dados", "Spec-Driven AI"],
+            github_url: "https://github.com/micaellimaj/bussola-radar-expansao-lakehouse-AI",
             collaborators: [
                 {
                     name: "Micael Lima",
