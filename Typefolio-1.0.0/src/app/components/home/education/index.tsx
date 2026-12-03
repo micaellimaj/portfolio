@@ -24,7 +24,6 @@ const Education = () => {
             date: "Março de 2026 — Agosto de 2027",
             title: "Pós-graduação em Engenharia de Dados e IA",
             institution: "XP Educação",
-            academicHighlight: "Bolsista de Mérito: Conquistada via concurso de bolsas (80% de gratuidade)",
             logo: "/images/education/xperiun.png",
             description: "Especialização focada no ciclo de vida completo do dado, desde a ingestão até a implementação de modelos de IA.",
             skills: [
@@ -38,7 +37,6 @@ const Education = () => {
             date: "Fevereiro de 2023 — Dezembro de 2025",
             title: "Tecnólogo em Análise e Desenvolvimento de Sistemas",
             institution: "Unifavip Wyden",
-            academicHighlight: "Bolsista Integral (100% ProUni) por desempenho acadêmico",
             logo: "/images/education/wyden.png",
             description: "Graduação com foco prático no desenvolvimento de soluções escaláveis e arquitetura de sistemas.",
             skills: [
@@ -51,7 +49,6 @@ const Education = () => {
     ];
 
     const certificateData: CertificateItem[] = [
-        { platform: "EF SET", course: "SET  English Certificate 67/100 (C1 Advanced)", date: "Setembro 2026" },
         { platform: "Xperiun", course: "Databricks & Delta Lake", date: "Agosto 2026" },
         { platform: "Xperiun", course: "Docker & Containers", date: "Agosto 2026" },
         { platform: "Xperiun", course: "APIs e Integração de dados", date: "Julho 2026" },
