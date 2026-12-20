@@ -9,13 +9,14 @@ const FeaturedWork = () => {
     const featureWork = [
         {
             title: "Radar de Expansão AI",
-            date: "Novembro de 2026 - Em andamento",
+            date: "Dezembro de 2026",
             category: "Challenge",
-            description: "Construção de uma arquitetura Lakehouse ponta a ponta (Bronze, Silver e Gold) desenvolvida com Spec-Driven Development e IA como parceira de código. O pipeline ingere e cruza dados públicos das APIs do IBGE e do Banco Central (BCB) via Python com persistência no Supabase, estrutura modelagem Star Schema, calcula scores de atratividade municipal e automatiza a atualização incremental via n8n, entregando um ranking executivo em Streamlit.",
+            description: "Lakehouse ponta a ponta (Bronze, Silver e Gold) no Neon (PostgreSQL serverless) desenvolvido com Spec-Driven Development e IA como parceira de código. O pipeline ingere e cruza dados oficiais do IBGE e do Banco Central (BCB) via Python em modelo Star Schema (5.571 municípios, 250.672 fatos municipais e 4.985 registros macro), automatiza a atualização semanal incremental via n8n e entrega um dashboard executivo em Streamlit com ranking de 338 municípios elegíveis (top 5 liderado por Itajaí-SC) e sinal macroeconômico mensal (Selic, IPCA e Dólar).",
             image: "/images/feature-work/RadarExpansao.jpeg",
             imagePosition: "object-left",
-            roles: ["Python", "Pandas", "PostgreSQL", "Supabase", "n8n", "Streamlit", "Engenharia de Dados", "Spec-Driven AI"],
+            roles: ["Python", "Pandas", "PostgreSQL", "Neon", "n8n", "Streamlit", "Pytest", "Spec-Driven AI"],
             github_url: "https://github.com/micaellimaj/bussola-radar-expansao-lakehouse-AI",
+            deploy_url: "https://busola-radar-academias.streamlit.app/",
             collaborators: [
                 {
                     name: "Micael Lima",

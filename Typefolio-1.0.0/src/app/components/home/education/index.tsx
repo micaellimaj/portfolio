@@ -49,6 +49,7 @@ const Education = () => {
     ];
 
     const certificateData: CertificateItem[] = [
+        { platform: "EF SET", course: "English Certificate 67/100 (C1 Advanced)", date: "Setembro 2026" },
         { platform: "Xperiun", course: "Databricks & Delta Lake", date: "Agosto 2026" },
         { platform: "Xperiun", course: "Docker & Containers", date: "Agosto 2026" },
         { platform: "Xperiun", course: "APIs e Integração de dados", date: "Julho 2026" },
